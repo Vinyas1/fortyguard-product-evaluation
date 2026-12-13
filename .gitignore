@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+venv/
+.venv/
+
+__pycache__/
+*.pyc
+
+.vscode/
+
+heatmap_result.json
+temperature_data.csv
+
+# Logs
+*.log

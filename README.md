@@ -209,8 +209,5 @@ This evaluation verifies internal data quality and consistency between product i
 
 Advanced Dashboard interfaces were explored, but segmentation generation, recurring monitoring, heat intelligence report generation, and map comparison generation were not executed.
 
-## Author
-
-Vinyas
 
 Data Engineering Internship Product Evaluation
